@@ -1,4 +1,12 @@
+@font-face {
+      font-family: 'Motherish';
+      src: url('Motherish-Medium.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+}
+
 body {
+    font-family: 'Motherish', sans-serif;
     background: url('pp,840x830-pad,1000x1000,f8f8f8.u2.png') center center repeat;
     background-size: 19em;
 }
