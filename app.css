@@ -1,12 +1,29 @@
 @font-face {
-      font-family: 'Motherish';
-      src: url('Motherish-Medium.otf') format('opentype');
-      font-weight: normal;
-      font-style: normal;
+    font-family: 'Motherish';
+    src: url('Motherish-Medium.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
 }
 
 body {
+    display: grid;
+    grid-template-columns: 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5%;
+    grid-template-rows: 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5% 12.5%;
     font-family: 'Motherish', sans-serif;
     background: url('pp,840x830-pad,1000x1000,f8f8f8.u2.png') center center repeat;
     background-size: 19em;
+    background-attachment: fixed;
+}
+
+header {
+    grid-column: 5/6;
+    grid-row: 1/1;
+}
+
+.whiteBg {
+    background-color: #F5F5F5;
+}
+
+#row {
+    
 }
