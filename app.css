@@ -19,3 +19,27 @@ body {
 .whiteBg {
     background-color: #F5F5F5;
 }
+
+#row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.halfOfRowAttachment {
+    width: 40vw;
+    height: 500px;
+}
+
+.halfOfRowText {
+    width: 45vw;
+}
+
+.thirdOfRowAttachment {
+    width: 30vw;
+    height: 500px;
+}
+
+.thirdOfRowText {
+    width: 35vw;
+}
