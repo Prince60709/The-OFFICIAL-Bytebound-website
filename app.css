@@ -20,10 +20,39 @@ body {
     background-size: 19em;
     background-attachment: fixed;
     text-align: center;
+    color: #332222;
+}
+
+h1 {
+    font-size: 3em;
+    margin: 0.67em 0;
+}
+
+h2 {
+    font-size: 2em;
+    margin: 0.83em 0;
+}
+
+h3 {
+    font-size: 1.5em;
+    margin: 1em 0;
+}
+
+p {
+    font-size: 1em;
+    margin: 1em 0;
+}
+
+a:link {
+    color: #7871fb;
+}
+
+a:visited {
+    color: #32488a;
 }
 
 .whiteBg {
-    background-color: #F5F5F5;
+    background-color: #eeeeee;
 }
 
 #row {
@@ -34,7 +63,7 @@ body {
 
 .halfOfRowAttachment {
     width: 40vw;
-    height: 50vh;
+    height: 27vw;
 }
 
 .halfOfRowText {
