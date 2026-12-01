@@ -2,6 +2,7 @@
     /* box-sizing: border-box; */
     margin: 0;
     /* padding: 0; */
+    image-rendering: pixelated;
 }
 
 @font-face {
@@ -24,23 +25,24 @@ body {
 }
 
 h1 {
-    font-size: 3em;
-    margin: 0.67em 0;
+    font-size: 10vw;
 }
 
 h2 {
-    font-size: 2em;
-    margin: 0.83em 0;
+    font-size: 7vw;
+    margin-top: 1.6vw;
+    margin-bottom: 0.5vw;
 }
 
 h3 {
-    font-size: 1.5em;
-    margin: 1em 0;
+    font-size: 4vw;
+    margin-top: 1.6vw;
+    margin-bottom: 0.5vw;
 }
 
 p {
-    font-size: 1em;
-    margin: 1em 0;
+    font-size: 1.5vw;
+    margin: 0.5vw;
 }
 
 a:link {
@@ -53,6 +55,12 @@ a:visited {
 
 .whiteBg {
     background-color: #eeeeee;
+}
+
+#bannerImg {
+    width: 80vw;
+    /* height: auto; */
+    margin: 0.5vw;
 }
 
 #row {
