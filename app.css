@@ -3,6 +3,7 @@
     margin: 0;
     /* padding: 0; */
     image-rendering: pixelated;
+    box-sizing: border-box;
 }
 
 @font-face {
@@ -22,6 +23,8 @@ body {
     background-attachment: fixed;
     text-align: center;
     color: #332222;
+    max-width: 100%;
+    overflow-x: hidden;
 }
 
 h1 {
@@ -36,12 +39,14 @@ h2 {
 
 h3 {
     font-size: 4vw;
-    margin-top: 1.6vw;
-    margin-bottom: 0.5vw;
+    /* margin-top: 1.6vw;
+    margin-bottom: 0.5vw; */
+    margin: 0.5vw;
 }
 
 p {
     font-size: 1.5vw;
+    /* margin: 0.5vw; */
     margin: 0.5vw;
 }
 
@@ -53,8 +58,13 @@ a:visited {
     color: #32488a;
 }
 
+a:hover {
+    color: #f00060;
+}
+
 .whiteBg {
     background-color: #eeeeee;
+    border: 0.6vw solid #eeeeee;
 }
 
 #bannerImg {
