@@ -107,6 +107,7 @@ a:hover {
 .creditsIcons {
     width: 10vw;
     height: 10vw;
+    border-radius: 12px;
 }
 
 .credit {
