@@ -1,2 +1,1 @@
-# byteboundWebsite
-The OFFICIAL Bytebound website😎
+# The OFFICIAL Bytebound website😎
