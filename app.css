@@ -101,13 +101,17 @@ a:hover {
 }
 
 .thirdOfRowText {
-    width: 24vw;
+    width: 33vw;
 }
 
 .creditsIcons {
     width: 10vw;
     height: 10vw;
     border-radius: 12px;
+}
+
+.creditsText {
+    width: 24vw;
 }
 
 .credit {
